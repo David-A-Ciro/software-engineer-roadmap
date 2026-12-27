@@ -28,3 +28,19 @@ Git is a distributed version control system used to track changes in source code
 
 \- `git merge`: Integrate branches.
 
+## Git Workflow
+
+This repository follows a basic branching workflow.
+
+- `main`: Stable version of the project.
+- `develop`: Integration branch for development.
+- `feature/*`: Branches used to develop new features.
+
+### Workflow Steps
+
+1. Create a feature branch from `develop`.
+2. Implement the feature.
+3. Commit the changes.
+4. Merge the feature branch into `develop`.
+5. Open a Pull Request to merge `develop` into `main`.
+
